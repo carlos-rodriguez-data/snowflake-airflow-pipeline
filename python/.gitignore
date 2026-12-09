@@ -1,0 +1,7 @@
+# Secretos: nunca a GitHub
+.env
+*.p8
+*.pem
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/

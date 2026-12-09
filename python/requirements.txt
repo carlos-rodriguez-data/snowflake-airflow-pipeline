@@ -1,0 +1,5 @@
+# Usar con Python 3.14. La versión 5.x del conector trae un módulo nativo nuevo
+# (sf_core_python) que Smart App Control de Windows bloquea por falta de reputación.
+snowflake-connector-python[pandas]>=4.8,<5
+python-dotenv
+requests
